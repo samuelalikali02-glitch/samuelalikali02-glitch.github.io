@@ -3,187 +3,125 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Samuel Alikali's portfolio in mechatronics engineering, robotics, embedded systems, Web3 and web development.">
-  <meta name="theme-color" content="#0b1020">
-  <title>Samuel Alikali | Engineering, Robotics & Web3</title>
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Portfolio of Samuel Ojima-Ojo Alikali — Mechatronics Engineering, embedded systems and Web3.">
+  <title>Samuel Ojima-Ojo Alikali | Mechatronics Engineer</title>
   <style>
-    :root {
-      --bg: #0b1020;
-      --surface: #121a2d;
-      --text: #f1f5f9;
-      --muted: #a6b2c7;
-      --accent: #65e6c4;
-      --border: #293650;
-      --radius: 18px;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-    body { font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
-    a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .container { width: min(1100px, 90%); margin-inline: auto; }
-    header { position: sticky; top: 0; z-index: 10; background: rgba(11,16,32,.96); border-bottom: 1px solid var(--border); backdrop-filter: blur(12px); }
-    .nav { min-height: 74px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-block: 14px; }
-    .logo { font-size: 1.15rem; font-weight: 800; }
-    .logo span, .accent { color: var(--accent); }
-    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-    nav a { color: var(--muted); font-size: .9rem; }
-    nav a:hover { color: var(--accent); }
-    .hero { padding-block: 100px 80px; background: radial-gradient(ellipse at 85% 15%, #173c45 0, transparent 35%), var(--bg); }
-    .eyebrow { display: inline-block; border: 1px solid #285c56; background: #102b2b; color: var(--accent); border-radius: 30px; padding: 7px 13px; font-size: .85rem; margin-bottom: 22px; }
-    h1 { font-size: clamp(2.7rem, 7vw, 5rem); line-height: 1.08; letter-spacing: -2px; max-width: 850px; }
-    .hero h2 { font-size: clamp(1.15rem, 3vw, 1.6rem); color: var(--muted); font-weight: 500; margin-top: 22px; }
-    .hero p { max-width: 700px; color: var(--muted); margin-top: 20px; font-size: 1.05rem; }
-    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border: 1px solid var(--accent); border-radius: 9px; background: var(--accent); color: #071711; font-weight: 700; transition: transform .2s, opacity .2s; }
-    .btn:hover { transform: translateY(-2px); opacity: .9; }
-    .btn.secondary { color: var(--text); background: transparent; border-color: var(--border); }
-    section { padding-block: 76px; }
-    .section-heading { margin-bottom: 28px; }
-    .label { color: var(--accent); font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; }
-    h2.section-title { font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; margin-top: 8px; }
-    .section-intro { max-width: 720px; color: var(--muted); margin-top: 12px; }
-    .panel, .project, .skill-group { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; }
-    .panel p, .project p { color: var(--muted); }
-    .panel p + p { margin-top: 15px; }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-    .project { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; transition: border-color .2s, transform .2s; }
-    .project:hover { border-color: #4e8e86; transform: translateY(-3px); }
-    .project.featured { border-color: #34776d; background: linear-gradient(145deg, #142a34, var(--surface)); }
-    .project-icon { font-size: 2rem; margin-bottom: 12px; }
-    .project h3, .skill-group h3, .experience h3 { font-size: 1.2rem; margin-bottom: 10px; }
-    .project p { margin-bottom: 14px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 20px; }
-    .tag { border: 1px solid var(--border); border-radius: 30px; padding: 4px 10px; color: #c5d5e6; font-size: .78rem; }
-    .project-links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: auto; padding-top: 5px; }
-    .project-links a, .text-link { color: var(--accent); font-weight: 700; font-size: .9rem; }
-    .project-links a:hover, .text-link:hover { text-decoration: underline; }
-    .skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    .skill-group ul { list-style: none; color: var(--muted); }
-    .skill-group li { padding: 5px 0; }
-    .skill-group li::before { content: "▹ "; color: var(--accent); }
-    .experience { border-left: 2px solid var(--accent); padding: 4px 0 4px 24px; }
-    .experience .meta { color: var(--accent); font-size: .9rem; margin-bottom: 10px; }
-    .experience p { color: var(--muted); max-width: 750px; }
-    .contact-panel { text-align: center; padding: 42px 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
-    .contact-panel p { max-width: 650px; color: var(--muted); margin: 14px auto 0; }
-    .contact-panel .actions { justify-content: center; }
-    footer { border-top: 1px solid var(--border); padding: 25px 0; color: var(--muted); text-align: center; font-size: .85rem; }
-    @media (max-width: 760px) {
-      .nav { align-items: flex-start; }
-      nav { gap: 10px 16px; }
-      .hero { padding-block: 70px 55px; }
-      .grid, .skills-grid { grid-template-columns: 1fr; }
-      section { padding-block: 55px; }
-      h1 { letter-spacing: -1px; }
-    }
+    :root{--bg:#0b1220;--panel:#121d30;--panel2:#17243a;--text:#edf3fc;--muted:#a8b6ca;--accent:#64d6c5;--line:#26364e}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .wrap{width:min(1080px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+    .brand{font-weight:800;letter-spacing:.02em;color:var(--text)} .navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:.93rem}
+    .hero{display:grid;grid-template-columns:1.35fr .65fr;gap:44px;align-items:center;padding:76px 0 68px}
+    .eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem}
+    h1{font-size:clamp(2.35rem,6vw,4.4rem);line-height:1.06;letter-spacing:-.045em;margin:14px 0}
+    h2{font-size:clamp(1.65rem,3vw,2.25rem);line-height:1.2;margin:0 0 24px;letter-spacing:-.025em}
+    h3{margin:0 0 9px;font-size:1.13rem}
+    p{color:var(--muted);margin:0 0 15px}
+    .intro{font-size:1.08rem;max-width:680px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .btn{display:inline-block;padding:11px 17px;border-radius:10px;background:var(--accent);color:#06201e;font-weight:800}
+    .btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .portrait-frame{width:min(300px,100%);aspect-ratio:4/5;margin:auto;border:1px solid #35516b;border-radius:24px;padding:9px;background:linear-gradient(145deg,#20364b,#101a2b);box-shadow:0 25px 70px #0006}
+    .portrait-frame img{width:100%;height:100%;object-fit:cover;border-radius:17px;display:block;background:#1b2b40}
+    .portrait-note{font-size:.75rem;text-align:center;margin:9px 0 0;color:#8fa2ba}
+    section{padding:58px 0;border-top:1px solid var(--line)}
+    .section-lead{max-width:720px;margin-bottom:25px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+    .card p{font-size:.95rem}
+    .taglist{display:flex;flex-wrap:wrap;gap:9px}
+    .tag{font-size:.88rem;color:#d8e5f5;background:var(--panel2);border:1px solid var(--line);padding:7px 11px;border-radius:999px}
+    .links{display:flex;gap:15px;flex-wrap:wrap;font-size:.92rem;margin-top:12px}
+    footer{padding:30px 0 45px;color:#8495ad;font-size:.9rem}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;gap:28px;padding:48px 0}.portrait-frame{width:min(260px,78%);grid-row:1}.grid{grid-template-columns:1fr}.navlinks{gap:11px;font-size:.82rem}nav{align-items:flex-start;flex-direction:column}}
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="logo" href="#home">Samuel<span>.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
-      </nav>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">SAMUEL ALIKALI</a>
+  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main class="wrap">
+  <section class="hero" style="border:0">
+    <div>
+      <div class="eyebrow">Mechatronics Engineering · Embedded Systems · Web3</div>
+      <h1>Samuel Ojima-Ojo Alikali</h1>
+      <p class="intro">Final-year B.Tech Mechatronics Engineering student at the Federal University of Technology, Minna, interested in building practical systems that connect mechanical design, electronics, embedded control and software.</p>
+      <p>I work across prototyping, microcontrollers, IoT and blockchain-enabled applications, with a focus on solving real-world problems through engineering and thoughtful system integration.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:samuelalikali02@gmail.com">Contact me</a>
+        <a class="btn secondary" href="https://github.com/samuelalikali02-glitch" target="_blank" rel="noopener">GitHub profile</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/alikali-ojima-ojo-samuel-85b83a3a7/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
-  </header>
-  <main>
-    <section class="hero" id="home">
-      <div class="container">
-        <span class="eyebrow">Mechatronics · Robotics · Web3</span>
-        <h1>Building practical solutions at the intersection of <span class="accent">engineering and technology.</span></h1>
-        <h2>Samuel Alikali — Mechatronics Engineering Student &amp; Developer</h2>
-        <p>I explore how hardware, software, automation and blockchain technology can solve practical problems. My project experience includes Arduino-based motion control, embedded systems and a deployed Ethereum Block Explorer.</p>
-        <div class="actions">
-          <a class="btn" href="#projects">Explore My Projects</a>
-          <a class="btn secondary" href="Samuel_Alikali_General_CV_Updated_Ethereum_Block_Explorer.pdf" download>Download My General CV ↓</a>
-          <a class="btn secondary" href="#contact">Get in Touch</a>
-        </div>
+    <div>
+      <div class="portrait-frame">
+        <img src="portrait.jpg" alt="Portrait of Samuel Ojima-Ojo Alikali" onerror="this.onerror=null;this.src='https://github.com/samuelalikali02-glitch.png';">
       </div>
-    </section>
-    <section id="about">
-      <div class="container">
-        <div class="section-heading"><span class="label">Introduction</span><h2 class="section-title">About Me</h2></div>
-        <div class="panel">
-          <p>I am a final-year Mechatronics Engineering student at the Federal University of Technology, Minna, Nigeria, interested in robotics, embedded systems, IoT, software development and Web3.</p>
-          <p>I enjoy learning by building projects that connect engineering concepts with practical applications. My project experience includes an Arduino-based 3-DOF flight simulator and a React application that retrieves data from Ethereum Mainnet.</p>
-          <p>I am undertaking industrial training at the National Agency for Science and Engineering Infrastructure (NASENI), gaining exposure to engineering and manufacturing activities.</p>
-        </div>
-      </div>
-    </section>
-    <section id="skills">
-      <div class="container">
-        <div class="section-heading"><span class="label">Technical toolkit</span><h2 class="section-title">Skills &amp; Technologies</h2><p class="section-intro">Tools and technologies I have worked with or explored through engineering projects and software development.</p></div>
-        <div class="skills-grid">
-          <div class="skill-group"><h3>Embedded &amp; Robotics</h3><ul><li>Arduino and Arduino IDE</li><li>ESP32 fundamentals</li><li>C++</li><li>Servo control and sensors</li><li>Embedded systems</li><li>Prototyping and IoT</li></ul></div>
-          <div class="skill-group"><h3>Web &amp; Web3</h3><ul><li>HTML and CSS</li><li>JavaScript and React</li><li>Alchemy SDK</li><li>Ethereum fundamentals</li><li>Git and GitHub</li><li>Vercel deployment</li></ul></div>
-          <div class="skill-group"><h3>Engineering &amp; Design</h3><ul><li>Mechatronics engineering</li><li>SolidWorks</li><li>CAD modelling</li><li>Electronics fundamentals</li><li>Problem solving</li><li>Technical documentation</li></ul></div>
-        </div>
-      </div>
-    </section>
-    <section id="projects">
-      <div class="container">
-        <div class="section-heading"><span class="label">Selected work</span><h2 class="section-title">Featured Projects</h2><p class="section-intro">A selection of my software and engineering work. Open linked repositories to explore available source code.</p></div>
-        <div class="grid">
-          <article class="project featured">
-            <div class="project-icon" aria-hidden="true">⛓️</div><h3>Ethereum Block Explorer</h3>
-            <p>A deployed React-based Web3 application connected to Ethereum Mainnet through the Alchemy SDK. It supports latest-block retrieval, block searches, transaction lookups and wallet ETH balance checks.</p>
-            <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Ethereum</span><span class="tag">Alchemy SDK</span><span class="tag">Vercel</span></div>
-            <div class="project-links"><a href="https://ethereum-block-explorer-two.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a href="https://github.com/samuelalikali02-glitch/ethereum-block-explorer" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div>
-          </article>
-          <article class="project">
-            <div class="project-icon" aria-hidden="true">🤖</div><h3>Arduino 3-DOF Flight Simulator</h3>
-            <p>A prototype motion platform using an Arduino Nano, MG996R servos and joystick inputs to explore aircraft pitch, roll and yaw control. The project also explores MPU6050 feedback and integration with a flight simulator.</p>
-            <div class="tags"><span class="tag">Arduino Nano</span><span class="tag">C++</span><span class="tag">Servo Control</span><span class="tag">Sensors</span></div>
-          </article>
-          <article class="project">
-            <div class="project-icon" aria-hidden="true">⚙️</div><h3>UAV Motor Project</h3>
-            <p>An engineering project involving UAV motor systems and related hardware. Add the exact motor type, objective, components and testing results as the project develops.</p>
-            <div class="tags"><span class="tag">Mechatronics</span><span class="tag">Hardware</span><span class="tag">Prototyping</span></div>
-          </article>
-          <article class="project">
-            <div class="project-icon" aria-hidden="true">🌐</div><h3>ESP32 &amp; IoT Exploration</h3>
-            <p>Practical exploration of microcontrollers, Wi-Fi connectivity, sensor integration and connected-device concepts.</p>
-            <div class="tags"><span class="tag">ESP32</span><span class="tag">IoT</span><span class="tag">Embedded Systems</span></div>
-          </article>
-          <article class="project">
-            <div class="project-icon" aria-hidden="true">💧</div><h3>Smart Water Dispenser</h3>
-            <p>A mechatronics project focused on smart dispensing, electronic control and automation concepts.</p>
-            <div class="tags"><span class="tag">Automation</span><span class="tag">Electronics</span><span class="tag">Mechatronics</span></div>
-          </article>
-          <article class="project">
-            <div class="project-icon" aria-hidden="true">📐</div><h3>CAD &amp; Mechanical Design</h3>
-            <p>Engineering design work involving CAD concepts, SolidWorks modelling and mechanical components.</p>
-            <div class="tags"><span class="tag">SolidWorks</span><span class="tag">CAD</span><span class="tag">Mechanical Design</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section id="experience">
-      <div class="container">
-        <div class="section-heading"><span class="label">Practical experience</span><h2 class="section-title">Experience &amp; Education</h2></div>
-        <div class="panel">
-          <div class="experience"><h3>Industrial Training — NASENI</h3><div class="meta">Abuja, Nigeria · Industrial Training</div><p>Gaining practical exposure to engineering and manufacturing activities, including participation in ongoing project work and technical prototyping.</p></div>
-          <hr style="border:0;border-top:1px solid #293650;margin:25px 0;">
-          <div class="experience"><h3>Federal University of Technology, Minna</h3><div class="meta">Mechatronics Engineering · Final Year</div><p>Studying the integration of mechanical systems, electronics, control, automation and computing.</p></div>
-        </div>
-      </div>
-    </section>
-    <section id="contact">
-      <div class="container">
-        <div class="contact-panel">
-          <span class="label">Have a project in mind?</span><h2 class="section-title">Let's Connect</h2>
-          <p>I'm interested in engineering projects, robotics, embedded systems, Web3 opportunities and web development collaborations. Feel free to reach out.</p>
-          <div class="actions">
-            <a class="btn" href="mailto:samuelalikali02@gmail.com">Email Me</a>
-            <a class="btn secondary" href="https://github.com/samuelalikali02-glitch" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-            <a class="btn secondary" href="https://fiverr.com/s/Em0xQ27" target="_blank" rel="noopener noreferrer">Fiverr Profile</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="container"><p>© 2026 Samuel Alikali. Built with HTML and CSS.</p></div></footer>
+      <p class="portrait-note">Portfolio portrait</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="eyebrow">Introduction</div><h2>About me</h2>
+    <p class="section-lead">I am a Mechatronics Engineering student developing experience in the design and integration of electromechanical systems and digital technologies. My interests include embedded systems, automation, IoT, prototyping and blockchain applications for verifiable records.</p>
+  </section>
+
+  <section id="projects">
+    <div class="eyebrow">Selected work</div><h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>PactChain</h3>
+        <p>A legacy escrow dApp exploring blockchain-based agreement and payment workflows. This public repository documents an earlier implementation and should not be interpreted as the current production architecture.</p>
+        <div class="links"><a href="https://github.com/samuelalikali02-glitch/pactchain" target="_blank" rel="noopener">Public GitHub repository ↗</a></div>
+      </article>
+      <article class="card">
+        <h3>CertiChain</h3>
+        <p>A blockchain-based certificate verification project focused on making issued credentials easier to verify.</p>
+        <div class="links"><a href="https://certichain-self-pi.vercel.app" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/samuelalikali02-glitch/certichain" target="_blank" rel="noopener">Source code ↗</a></div>
+      </article>
+      <article class="card">
+        <h3>AssetChain</h3>
+        <p>An ongoing academic research direction exploring verifiable real-world asset passports for the identification, registration, management and verification of physical assets such as vehicles, property and machinery.</p>
+        <div class="links"><a href="https://github.com/samuelalikali02-glitch/assetchain-mvp" target="_blank" rel="noopener">Project repository ↗</a></div>
+      </article>
+      <article class="card">
+        <h3>Ethereum Block Explorer</h3>
+        <p>A web application for exploring Ethereum blockchain data and transactions.</p>
+        <div class="links"><a href="https://ethereum-block-explorer-two.vercel.app" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/samuelalikali02-glitch/ethereum-block-explorer" target="_blank" rel="noopener">Source code ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="eyebrow">Engineering practice</div><h2>Industrial training · NASENI</h2>
+    <p class="section-lead">Industrial training with the National Agency for Science and Engineering Infrastructure (NASENI), Directorate of Engineering and Manufacturing Infrastructure, May–November 2026.</p>
+    <div class="grid">
+      <article class="card"><h3>PowerShare</h3><p>Project experience involving practical power-system concepts, electrical integration and engineering problem-solving.</p></article>
+      <article class="card"><h3>3-DOF Flight Simulator</h3><p>Exposure to multi-axis motion, mechanical structure, actuation and control-system integration.</p></article>
+      <article class="card"><h3>Bean Picker</h3><p>Experience with an agricultural machine concept involving mechanical design and electromechanical problem-solving.</p></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="eyebrow">Technical toolkit</div><h2>Skills & interests</h2>
+    <div class="taglist">
+      <span class="tag">SolidWorks</span><span class="tag">Arduino IDE</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">HTML & CSS</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Solidity</span><span class="tag">Ethereum</span><span class="tag">Git & GitHub</span><span class="tag">Embedded systems</span><span class="tag">IoT</span><span class="tag">Prototyping</span><span class="tag">Web3</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="eyebrow">Get in touch</div><h2>Let's connect</h2>
+    <p>For engineering projects, collaboration and professional opportunities:</p>
+    <div class="links"><a href="mailto:samuelalikali02@gmail.com">samuelalikali02@gmail.com</a><a href="https://www.linkedin.com/in/alikali-ojima-ojo-samuel-85b83a3a7/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/samuelalikali02-glitch" target="_blank" rel="noopener">GitHub</a></div>
+  </section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Samuel Ojima-Ojo Alikali. Built with care.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
